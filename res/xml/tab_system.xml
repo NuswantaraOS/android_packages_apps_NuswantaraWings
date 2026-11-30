@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <org.nuswantara.wings.ui.WingsCategoryCardPreference
+        android:fragment="org.nuswantara.wings.fragments.SystemThemeFragment"
+        android:icon="@drawable/ic_wings_theme"
+        android:key="tab_system_theme"
+        android:summary="@string/wings_card_theme_summary"
+        android:title="@string/wings_system_theme_category"
+        app:badgeColor="@color/wings_badge_cyan" />
+
+    <org.nuswantara.wings.ui.WingsCategoryCardPreference
+        android:fragment="org.nuswantara.wings.fragments.SystemCaptureFragment"
+        android:icon="@drawable/ic_wings_capture"
+        android:key="tab_system_capture"
+        android:summary="@string/wings_card_capture_summary"
+        android:title="@string/wings_system_capture_category"
+        app:badgeColor="@color/wings_badge_red" />
+
+    <org.nuswantara.wings.ui.WingsCategoryCardPreference
+        android:fragment="org.nuswantara.wings.fragments.AboutFragment"
+        android:icon="@drawable/ic_wings_about"
+        android:key="tab_system_about"
+        android:summary="@string/wings_about_summary"
+        android:title="@string/wings_about_title"
+        app:badgeColor="@color/wings_badge_green" />
+
+</PreferenceScreen>

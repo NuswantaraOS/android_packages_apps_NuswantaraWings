@@ -17,6 +17,10 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     android:title="@string/wings_about_title">
 
+    <org.nuswantara.wings.ui.WingsAboutHeroPreference
+        android:key="about_hero_banner"
+        android:selectable="false" />
+
     <PreferenceCategory
         android:key="about_build_category"
         android:title="@string/wings_about_build_category">

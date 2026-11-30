@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/wings_system_theme_category">
+
+    <lineageos.preference.LineageSecureSettingSwitchPreference
+        android:defaultValue="false"
+        android:key="berry_black_theme"
+        android:summary="@string/wings_black_theme_summary"
+        android:title="@string/wings_black_theme_title" />
+
+    <lineageos.preference.LineageSystemSettingSwitchPreference
+        android:defaultValue="false"
+        android:key="proximity_on_wake"
+        android:summary="@string/wings_proximity_wake_summary"
+        android:title="@string/wings_proximity_wake_title" />
+
+</PreferenceScreen>

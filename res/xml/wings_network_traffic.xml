@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/wings_net_traffic_category">
+
+    <lineageos.preference.LineageSecureSettingListPreference
+        android:defaultValue="0"
+        android:dialogTitle="@string/wings_net_traffic_mode_title"
+        android:entries="@array/wings_net_traffic_mode_entries"
+        android:entryValues="@array/wings_net_traffic_mode_values"
+        android:key="network_traffic_mode"
+        android:title="@string/wings_net_traffic_mode_title"
+        app:useSimpleSummaryProvider="true" />
+
+    <lineageos.preference.LineageSecureSettingListPreference
+        android:defaultValue="1"
+        android:dialogTitle="@string/wings_net_traffic_position_title"
+        android:entries="@array/wings_net_traffic_position_entries"
+        android:entryValues="@array/wings_net_traffic_position_values"
+        android:key="network_traffic_position"
+        android:title="@string/wings_net_traffic_position_title"
+        app:useSimpleSummaryProvider="true" />
+
+    <lineageos.preference.LineageSecureSettingListPreference
+        android:defaultValue="4"
+        android:dialogTitle="@string/wings_net_traffic_units_title"
+        android:entries="@array/wings_net_traffic_units_entries"
+        android:entryValues="@array/wings_net_traffic_units_values"
+        android:key="network_traffic_units"
+        android:title="@string/wings_net_traffic_units_title"
+        app:useSimpleSummaryProvider="true" />
+
+    <lineageos.preference.LineageSecureSettingListPreference
+        android:defaultValue="1"
+        android:dialogTitle="@string/wings_net_traffic_show_units_title"
+        android:entries="@array/wings_net_traffic_show_units_entries"
+        android:entryValues="@array/wings_net_traffic_show_units_values"
+        android:key="network_traffic_show_units"
+        android:title="@string/wings_net_traffic_show_units_title"
+        app:useSimpleSummaryProvider="true" />
+
+    <lineageos.preference.LineageSecureSettingSwitchPreference
+        android:defaultValue="false"
+        android:key="network_traffic_autohide"
+        android:summary="@string/wings_net_traffic_autohide_summary"
+        android:title="@string/wings_net_traffic_autohide_title" />
+
+    <lineageos.preference.LineageSecureSettingSwitchPreference
+        android:defaultValue="false"
+        android:key="network_traffic_hide_arrows"
+        android:summary="@string/wings_net_traffic_hide_arrows_summary"
+        android:title="@string/wings_net_traffic_hide_arrows_title" />
+
+</PreferenceScreen>

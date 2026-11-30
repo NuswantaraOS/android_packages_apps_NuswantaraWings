@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <org.nuswantara.wings.ui.WingsCategoryCardPreference
+        android:fragment="org.nuswantara.wings.fragments.BatteryOptionsFragment"
+        android:icon="@drawable/ic_wings_battery"
+        android:key="tab_statusbar_battery"
+        android:summary="@string/wings_card_battery_summary"
+        android:title="@string/wings_battery_category"
+        app:badgeColor="@color/wings_badge_blue" />
+
+    <org.nuswantara.wings.ui.WingsCategoryCardPreference
+        android:fragment="org.nuswantara.wings.fragments.ClockOptionsFragment"
+        android:icon="@drawable/ic_wings_clock"
+        android:key="tab_statusbar_clock"
+        android:summary="@string/wings_card_clock_summary"
+        android:title="@string/wings_clock_category"
+        app:badgeColor="@color/wings_badge_pink" />
+
+    <org.nuswantara.wings.ui.WingsCategoryCardPreference
+        android:fragment="org.nuswantara.wings.fragments.QuickSettingsFragment"
+        android:icon="@drawable/ic_wings_qs"
+        android:key="tab_statusbar_qs"
+        android:summary="@string/wings_qs_summary"
+        android:title="@string/wings_qs_title"
+        app:badgeColor="@color/wings_badge_amber" />
+
+    <org.nuswantara.wings.ui.WingsCategoryCardPreference
+        android:fragment="org.nuswantara.wings.fragments.NetworkTrafficFragment"
+        android:icon="@drawable/ic_wings_traffic"
+        android:key="tab_statusbar_traffic"
+        android:summary="@string/wings_card_traffic_summary"
+        android:title="@string/wings_net_traffic_category"
+        app:badgeColor="@color/wings_badge_magenta" />
+
+    <org.nuswantara.wings.ui.WingsCategoryCardPreference
+        android:fragment="org.nuswantara.wings.fragments.StatusBarIconsFragment"
+        android:icon="@drawable/ic_wings_statusbar"
+        android:key="tab_statusbar_icons"
+        android:summary="@string/wings_card_icons_summary"
+        android:title="@string/wings_misc_category"
+        app:badgeColor="@color/wings_badge_orange" />
+
+</PreferenceScreen>

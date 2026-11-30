@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <org.nuswantara.wings.ui.WingsCategoryCardPreference
+        android:fragment="org.nuswantara.wings.fragments.ButtonsVolumeFragment"
+        android:icon="@drawable/ic_wings_buttons"
+        android:key="tab_hardware_volume"
+        android:summary="@string/wings_card_volume_summary"
+        android:title="@string/wings_buttons_volume_category"
+        app:badgeColor="@color/wings_badge_amber" />
+
+    <org.nuswantara.wings.ui.WingsCategoryCardPreference
+        android:fragment="org.nuswantara.wings.fragments.ButtonsPowerFragment"
+        android:icon="@drawable/ic_wings_power"
+        android:key="tab_hardware_power"
+        android:summary="@string/wings_card_power_summary"
+        android:title="@string/wings_power_hardware_title"
+        app:badgeColor="@color/wings_badge_orange" />
+
+</PreferenceScreen>

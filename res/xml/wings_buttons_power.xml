@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/wings_power_hardware_title">
+
+    <PreferenceCategory
+        android:key="buttons_power_category"
+        android:title="@string/wings_buttons_power_category">
+
+        <lineageos.preference.LineageSystemSettingSwitchPreference
+            android:defaultValue="false"
+            android:key="torch_long_press_power_gesture"
+            android:summary="@string/wings_power_torch_summary"
+            android:title="@string/wings_power_torch_title" />
+
+        <lineageos.preference.LineageSystemSettingListPreference
+            android:defaultValue="0"
+            android:dependency="torch_long_press_power_gesture"
+            android:dialogTitle="@string/wings_power_torch_timeout_title"
+            android:entries="@array/wings_torch_timeout_entries"
+            android:entryValues="@array/wings_torch_timeout_values"
+            android:key="torch_long_press_power_timeout"
+            android:title="@string/wings_power_torch_timeout_title"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="buttons_hardware_category"
+        android:title="@string/wings_buttons_hardware_category">
+
+        <lineageos.preference.LineageGlobalSettingSwitchPreference
+            android:defaultValue="true"
+            android:key="wake_when_plugged_or_unplugged"
+            android:summary="@string/wings_wake_on_plug_summary"
+            android:title="@string/wings_wake_on_plug_title" />
+
+        <lineageos.preference.LineageSystemSettingSwitchPreference
+            android:defaultValue="false"
+            android:key="high_touch_polling_rate_enable"
+            android:summary="@string/wings_high_touch_polling_summary"
+            android:title="@string/wings_high_touch_polling_title" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

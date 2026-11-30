@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/wings_buttons_volume_category">
+
+    <lineageos.preference.LineageSecureSettingSwitchPreference
+        android:defaultValue="false"
+        android:key="volume_panel_on_left"
+        android:summary="@string/wings_volume_panel_left_summary"
+        android:title="@string/wings_volume_panel_left_title" />
+
+    <lineageos.preference.LineageSystemSettingSwitchPreference
+        android:defaultValue="false"
+        android:key="swap_volume_keys_on_rotation"
+        android:summary="@string/wings_volume_swap_summary"
+        android:title="@string/wings_volume_swap_title" />
+
+    <lineageos.preference.LineageSystemSettingSwitchPreference
+        android:defaultValue="false"
+        android:key="volume_wake_screen"
+        android:summary="@string/wings_volume_wake_summary"
+        android:title="@string/wings_volume_wake_title" />
+
+    <lineageos.preference.LineageSystemSettingSwitchPreference
+        android:defaultValue="false"
+        android:key="volume_answer_call"
+        android:summary="@string/wings_volume_answer_summary"
+        android:title="@string/wings_volume_answer_title" />
+
+    <lineageos.preference.LineageSystemSettingSwitchPreference
+        android:defaultValue="false"
+        android:key="volume_up_and_down_mute"
+        android:summary="@string/wings_volume_both_mute_summary"
+        android:title="@string/wings_volume_both_mute_title" />
+
+</PreferenceScreen>

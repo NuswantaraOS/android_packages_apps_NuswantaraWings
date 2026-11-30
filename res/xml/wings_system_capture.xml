@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/wings_system_capture_category">
+
+    <lineageos.preference.SecureSettingSwitchPreference
+        android:defaultValue="false"
+        android:key="window_ignore_secure"
+        android:summary="@string/wings_ignore_secure_summary"
+        android:title="@string/wings_ignore_secure_title" />
+
+    <lineageos.preference.SystemSettingSwitchPreference
+        android:defaultValue="true"
+        android:key="screenshot_shutter_sound"
+        android:summary="@string/wings_screenshot_sound_summary"
+        android:title="@string/wings_screenshot_sound_title" />
+
+    <lineageos.preference.LineageSystemSettingSwitchPreference
+        android:defaultValue="false"
+        android:key="click_partial_screenshot"
+        android:summary="@string/wings_partial_screenshot_summary"
+        android:title="@string/wings_partial_screenshot_title" />
+
+</PreferenceScreen>

@@ -6,7 +6,14 @@
     public <init>();
 }
 
-# Keep custom Preferences instantiated from XML
+# Keep custom Views and Preferences instantiated from XML
+-keep public class org.nuswantara.wings.ui.** {
+    public <init>(android.content.Context);
+    public <init>(android.content.Context, android.util.AttributeSet);
+    public <init>(android.content.Context, android.util.AttributeSet, int);
+    public <init>(android.content.Context, android.util.AttributeSet, int, int);
+}
+
 -keep public class * extends androidx.preference.Preference {
     public <init>(android.content.Context, android.util.AttributeSet);
     public <init>(android.content.Context, android.util.AttributeSet, int);

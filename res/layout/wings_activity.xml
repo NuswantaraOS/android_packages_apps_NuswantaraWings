@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+     Copyright (C) 2021 Nusantara Android Development
      Copyright (C) 2026 NuswantaraOS
 
      Licensed under the Apache License, Version 2.0 (the "License");
@@ -15,6 +16,97 @@
      limitations under the License.
 -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/wings_content"
     android:layout_width="match_parent"
-    android:layout_height="match_parent" />
+    android:layout_height="match_parent">
+
+    <!-- Main Nusantara Hub: Brand Strip + Bubble Pill Nav + Swipeable ViewPager2 -->
+    <LinearLayout
+        android:id="@+id/wings_hub_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Compact Nusantara Brand Banner -->
+        <LinearLayout
+            android:id="@+id/wings_header_banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/wings_banner_bg"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="18dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="18dp"
+            android:paddingBottom="14dp">
+
+            <ImageView
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_wings_logo"
+                android:tint="@color/settingslib_materialColorOnPrimaryContainer" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/wings_banner_brand"
+                    android:textColor="@color/settingslib_materialColorOnPrimaryContainer"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/wings_banner_subtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:textColor="@color/settingslib_materialColorOnPrimaryContainer"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_wings_about"
+                android:tint="@color/settingslib_materialColorOnPrimaryContainer" />
+        </LinearLayout>
+
+        <!-- Authentic Nusantara Colorful Expanding Bubble Pill Navigation Bar -->
+        <org.nuswantara.wings.ui.WingsBubbleNavBar
+            android:id="@+id/wings_bubble_nav"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Swipeable Category Tabs -->
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/wings_view_pager"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <!-- Detail Screen Container when opening a category card or deep link -->
+    <FrameLayout
+        android:id="@+id/wings_detail_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+</FrameLayout>

@@ -18,6 +18,22 @@
 
     <!-- App & Dashboard -->
     <string name="wings_title">NuswantaraWings</string>
+    <string name="wings_banner_brand">NuswantaraOS</string>
+    <string name="wings_tab_system">Sistem</string>
+    <string name="wings_tab_lockscreen">Kunci</string>
+    <string name="wings_tab_statusbar">Status</string>
+    <string name="wings_tab_hardware">Tombol</string>
+
+    <string name="wings_card_theme_summary">Tema hitam pekat AMOLED dan sensor jarak bangun layar</string>
+    <string name="wings_card_capture_summary">Abaikan FLAG_SECURE, suara rana, dan tangkapan sebagian</string>
+    <string name="wings_card_battery_summary">Gaya ikon baterai dan posisi persentase</string>
+    <string name="wings_card_clock_summary">Posisi jam, gaya AM/PM, detik, dan sembunyikan otomatis</string>
+    <string name="wings_card_traffic_summary">Monitor kecepatan unggah &amp; unduh secara real-time</string>
+    <string name="wings_card_icons_summary">Ketuk dua kali matikan layar dan ikon bilah status</string>
+    <string name="wings_card_volume_summary">Panel volume kiri, tukar saat rotasi, bangun, dan bisu</string>
+    <string name="wings_card_power_summary">Senter tombol daya, nyala saat cas, dan touch polling</string>
+    <string name="wings_power_hardware_title">Daya &amp; perangkat keras</string>
+
     <string name="wings_unknown">Tidak diketahui</string>
     <string name="wings_off">Nonaktif</string>
     <string name="wings_position_left">Kiri</string>

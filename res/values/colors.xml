@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2021 Nusantara Android Development
+     Copyright (C) 2026 NuswantaraOS
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <!-- Authentic NusantaraWings 4-tab Bubble Nav palette -->
+    <color name="wings_tab_system_active">#52B788</color>
+    <color name="wings_tab_system_bg">#3352B788</color>
+
+    <color name="wings_tab_lockscreen_active">#C9514D</color>
+    <color name="wings_tab_lockscreen_bg">#33C9514D</color>
+
+    <color name="wings_tab_statusbar_active">#007EA7</color>
+    <color name="wings_tab_statusbar_bg">#33007EA7</color>
+
+    <color name="wings_tab_hardware_active">#FFB300</color>
+    <color name="wings_tab_hardware_bg">#33FFB300</color>
+
+    <!-- Authentic NusantaraWings category card icon badge colors -->
+    <color name="wings_badge_red">#C9514D</color>
+    <color name="wings_badge_blue">#007EA7</color>
+    <color name="wings_badge_green">#52B788</color>
+    <color name="wings_badge_orange">#F4511E</color>
+    <color name="wings_badge_cyan">#00ACC1</color>
+    <color name="wings_badge_amber">#FFB300</color>
+    <color name="wings_badge_pink">#F45B69</color>
+    <color name="wings_badge_magenta">#C2185B</color>
+</resources>

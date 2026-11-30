@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <org.nuswantara.wings.ui.WingsCategoryCardPreference
+        android:fragment="org.nuswantara.wings.fragments.LockScreenFragment"
+        android:icon="@drawable/ic_wings_lockscreen"
+        android:key="tab_lockscreen_items"
+        android:summary="@string/wings_lockscreen_summary"
+        android:title="@string/wings_lockscreen_title"
+        app:badgeColor="@color/wings_badge_red" />
+
+</PreferenceScreen>
