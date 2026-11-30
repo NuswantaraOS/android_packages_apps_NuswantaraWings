@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 NuswantaraOS
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/wings_about_title">
+
+    <PreferenceCategory
+        android:key="about_build_category"
+        android:title="@string/wings_about_build_category">
+
+        <Preference
+            android:key="about_version"
+            android:selectable="false"
+            android:title="@string/wings_about_version_title" />
+
+        <Preference
+            android:key="about_build_type"
+            android:selectable="false"
+            android:title="@string/wings_about_build_type_title" />
+
+        <Preference
+            android:key="about_maintainer"
+            android:selectable="false"
+            android:title="@string/wings_about_maintainer_title" />
+
+        <Preference
+            android:key="about_device"
+            android:selectable="false"
+            android:title="@string/wings_about_device_title" />
+
+        <Preference
+            android:key="about_android_base"
+            android:selectable="false"
+            android:title="@string/wings_about_base_title" />
+
+        <Preference
+            android:key="about_build_date"
+            android:selectable="false"
+            android:title="@string/wings_about_build_date_title" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="about_links_category"
+        android:title="@string/wings_about_links_category">
+
+        <Preference
+            android:key="about_github"
+            android:summary="https://github.com/NuswantaraOS"
+            android:title="@string/wings_about_github_title">
+            <intent
+                android:action="android.intent.action.VIEW"
+                android:data="https://github.com/NuswantaraOS" />
+        </Preference>
+
+        <Preference
+            android:key="about_heritage"
+            android:selectable="false"
+            android:summary="@string/wings_about_heritage_summary"
+            android:title="@string/wings_about_heritage_title" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

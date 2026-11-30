@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 NuswantaraOS
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/wings_title">
+
+    <PreferenceCategory
+        android:key="wings_interface_category"
+        android:title="@string/wings_category_interface">
+
+        <Preference
+            android:fragment="org.nuswantara.wings.fragments.StatusBarFragment"
+            android:icon="@drawable/ic_wings_statusbar"
+            android:key="wings_statusbar"
+            android:summary="@string/wings_statusbar_summary"
+            android:title="@string/wings_statusbar_title" />
+
+        <Preference
+            android:fragment="org.nuswantara.wings.fragments.QuickSettingsFragment"
+            android:icon="@drawable/ic_wings_qs"
+            android:key="wings_qs"
+            android:summary="@string/wings_qs_summary"
+            android:title="@string/wings_qs_title" />
+
+        <Preference
+            android:fragment="org.nuswantara.wings.fragments.LockScreenFragment"
+            android:icon="@drawable/ic_wings_lockscreen"
+            android:key="wings_lockscreen"
+            android:summary="@string/wings_lockscreen_summary"
+            android:title="@string/wings_lockscreen_title" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="wings_device_category"
+        android:title="@string/wings_category_device">
+
+        <Preference
+            android:fragment="org.nuswantara.wings.fragments.ButtonsFragment"
+            android:icon="@drawable/ic_wings_buttons"
+            android:key="wings_buttons"
+            android:summary="@string/wings_buttons_summary"
+            android:title="@string/wings_buttons_title" />
+
+        <Preference
+            android:fragment="org.nuswantara.wings.fragments.SystemMiscFragment"
+            android:icon="@drawable/ic_wings_system"
+            android:key="wings_system"
+            android:summary="@string/wings_system_summary"
+            android:title="@string/wings_system_title" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="wings_info_category"
+        android:title="@string/wings_category_info">
+
+        <Preference
+            android:fragment="org.nuswantara.wings.fragments.AboutFragment"
+            android:icon="@drawable/ic_wings_about"
+            android:key="wings_about"
+            android:summary="@string/wings_about_summary"
+            android:title="@string/wings_about_title" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

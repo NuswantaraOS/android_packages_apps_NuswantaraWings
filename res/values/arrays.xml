@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 NuswantaraOS
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+
+    <!-- Status bar clock position -->
+    <string-array name="wings_clock_position_entries" translatable="false">
+        <item>@string/wings_position_right</item>
+        <item>@string/wings_position_center</item>
+        <item>@string/wings_position_left</item>
+    </string-array>
+    <string-array name="wings_clock_position_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <!-- Status bar clock AM/PM -->
+    <string-array name="wings_clock_am_pm_entries" translatable="false">
+        <item>@string/wings_am_pm_normal</item>
+        <item>@string/wings_am_pm_small</item>
+        <item>@string/wings_am_pm_hidden</item>
+    </string-array>
+    <string-array name="wings_clock_am_pm_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <!-- Status bar battery style -->
+    <string-array name="wings_battery_style_entries" translatable="false">
+        <item>@string/wings_battery_style_icon</item>
+        <item>@string/wings_battery_style_circle</item>
+        <item>@string/wings_battery_style_dotted_circle</item>
+        <item>@string/wings_battery_style_text</item>
+    </string-array>
+    <string-array name="wings_battery_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>3</item>
+        <item>2</item>
+    </string-array>
+
+    <!-- Status bar battery percentage -->
+    <string-array name="wings_battery_percent_entries" translatable="false">
+        <item>@string/wings_battery_percent_hidden</item>
+        <item>@string/wings_battery_percent_inside</item>
+        <item>@string/wings_battery_percent_next</item>
+    </string-array>
+    <string-array name="wings_battery_percent_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <!-- Network traffic mode -->
+    <string-array name="wings_net_traffic_mode_entries" translatable="false">
+        <item>@string/wings_net_traffic_off</item>
+        <item>@string/wings_net_traffic_up</item>
+        <item>@string/wings_net_traffic_down</item>
+        <item>@string/wings_net_traffic_all</item>
+    </string-array>
+    <string-array name="wings_net_traffic_mode_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <!-- Network traffic position -->
+    <string-array name="wings_net_traffic_position_entries" translatable="false">
+        <item>@string/wings_position_left</item>
+        <item>@string/wings_position_center</item>
+        <item>@string/wings_position_right</item>
+    </string-array>
+    <string-array name="wings_net_traffic_position_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <!-- Network traffic units -->
+    <string-array name="wings_net_traffic_units_entries" translatable="false">
+        <item>@string/wings_net_units_kilobits</item>
+        <item>@string/wings_net_units_megabits</item>
+        <item>@string/wings_net_units_kilobytes</item>
+        <item>@string/wings_net_units_megabytes</item>
+        <item>@string/wings_net_units_auto</item>
+    </string-array>
+    <string-array name="wings_net_traffic_units_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+
+    <!-- Network traffic unit display -->
+    <string-array name="wings_net_traffic_show_units_entries" translatable="false">
+        <item>@string/wings_net_show_units_off</item>
+        <item>@string/wings_net_show_units_on</item>
+        <item>@string/wings_net_show_units_compact</item>
+    </string-array>
+    <string-array name="wings_net_traffic_show_units_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <!-- Quick Settings pulldown -->
+    <string-array name="wings_qs_quick_pulldown_entries" translatable="false">
+        <item>@string/wings_off</item>
+        <item>@string/wings_position_right</item>
+        <item>@string/wings_position_left</item>
+    </string-array>
+    <string-array name="wings_qs_quick_pulldown_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <!-- Quick Settings brightness slider -->
+    <string-array name="wings_qs_brightness_slider_entries" translatable="false">
+        <item>@string/wings_brightness_never</item>
+        <item>@string/wings_brightness_expanded</item>
+        <item>@string/wings_brightness_always</item>
+    </string-array>
+    <string-array name="wings_qs_brightness_slider_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <!-- Quick Settings brightness position -->
+    <string-array name="wings_qs_brightness_position_entries" translatable="false">
+        <item>@string/wings_position_top</item>
+        <item>@string/wings_position_bottom</item>
+    </string-array>
+    <string-array name="wings_qs_brightness_position_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+
+    <!-- Torch timeout -->
+    <string-array name="wings_torch_timeout_entries" translatable="false">
+        <item>@string/wings_torch_timeout_never</item>
+        <item>@string/wings_torch_timeout_1min</item>
+        <item>@string/wings_torch_timeout_2min</item>
+        <item>@string/wings_torch_timeout_5min</item>
+        <item>@string/wings_torch_timeout_10min</item>
+    </string-array>
+    <string-array name="wings_torch_timeout_values" translatable="false">
+        <item>0</item>
+        <item>60</item>
+        <item>120</item>
+        <item>300</item>
+        <item>600</item>
+    </string-array>
+
+</resources>

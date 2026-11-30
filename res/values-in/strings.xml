@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 NuswantaraOS
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+
+    <!-- App & Dashboard -->
+    <string name="wings_title">NuswantaraWings</string>
+    <string name="wings_unknown">Tidak diketahui</string>
+    <string name="wings_off">Nonaktif</string>
+    <string name="wings_position_left">Kiri</string>
+    <string name="wings_position_center">Tengah</string>
+    <string name="wings_position_right">Kanan</string>
+    <string name="wings_position_top">Atas</string>
+    <string name="wings_position_bottom">Bawah</string>
+
+    <string name="wings_category_interface">Antarmuka</string>
+    <string name="wings_category_device">Perangkat &amp; Sistem</string>
+    <string name="wings_category_info">Informasi</string>
+
+    <string name="wings_statusbar_title">Bilah status</string>
+    <string name="wings_statusbar_summary">Jam, baterai, monitor lalu lintas jaringan, dan ikon bilah status</string>
+
+    <string name="wings_qs_title">Setelan Cepat</string>
+    <string name="wings_qs_summary">Tarik cepat, Dual Shade, dan penggeser kecerahan</string>
+
+    <string name="wings_lockscreen_title">Layar kunci</string>
+    <string name="wings_lockscreen_summary">Keamanan menu daya, acak PIN, dan rotasi layar kunci</string>
+
+    <string name="wings_buttons_title">Tombol &amp; perangkat keras</string>
+    <string name="wings_buttons_summary">Panel volume, senter tombol daya, dan respons sentuh</string>
+
+    <string name="wings_system_title">Sistem &amp; lain-lain</string>
+    <string name="wings_system_summary">Kontrol tangkapan layar, abaikan FLAG_SECURE, dan tema hitam pekat</string>
+
+    <string name="wings_about_title">Tentang NuswantaraOS</string>
+    <string name="wings_about_summary">Versi build, nama kode, maintainer, dan info proyek</string>
+
+    <!-- Status Bar -->
+    <string name="wings_clock_category">Jam</string>
+    <string name="wings_clock_position_title">Posisi jam</string>
+    <string name="wings_clock_am_pm_title">Gaya AM/PM</string>
+    <string name="wings_am_pm_normal">Normal</string>
+    <string name="wings_am_pm_small">Kecil</string>
+    <string name="wings_am_pm_hidden">Sembunyikan</string>
+    <string name="wings_clock_seconds_title">Tampilkan detik</string>
+    <string name="wings_clock_seconds_summary">Tampilkan detik pada jam di bilah status</string>
+    <string name="wings_clock_auto_hide_title">Sembunyikan jam otomatis</string>
+    <string name="wings_clock_auto_hide_summary">Sembunyikan jam saat berada di layar utama</string>
+
+    <string name="wings_battery_category">Baterai</string>
+    <string name="wings_battery_style_title">Gaya ikon baterai</string>
+    <string name="wings_battery_style_icon">Ikon</string>
+    <string name="wings_battery_style_circle">Lingkaran</string>
+    <string name="wings_battery_style_dotted_circle">Lingkaran titik</string>
+    <string name="wings_battery_style_text">Teks saja</string>
+    <string name="wings_battery_percent_title">Persentase baterai</string>
+    <string name="wings_battery_percent_hidden">Sembunyikan</string>
+    <string name="wings_battery_percent_inside">Di dalam ikon</string>
+    <string name="wings_battery_percent_next">Di sebelah ikon</string>
+
+    <string name="wings_net_traffic_category">Monitor kecepatan jaringan</string>
+    <string name="wings_net_traffic_mode_title">Mode tampilan</string>
+    <string name="wings_net_traffic_off">Nonaktif</string>
+    <string name="wings_net_traffic_up">Unggah saja</string>
+    <string name="wings_net_traffic_down">Unduh saja</string>
+    <string name="wings_net_traffic_all">Unggah &amp; unduh</string>
+    <string name="wings_net_traffic_position_title">Posisi</string>
+    <string name="wings_net_traffic_units_title">Satuan kecepatan</string>
+    <string name="wings_net_units_kilobits">Kilobit per detik (kb/s)</string>
+    <string name="wings_net_units_megabits">Megabit per detik (Mb/s)</string>
+    <string name="wings_net_units_kilobytes">Kilobita per detik (kB/s)</string>
+    <string name="wings_net_units_megabytes">Megabita per detik (MB/s)</string>
+    <string name="wings_net_units_auto">Otomatis</string>
+    <string name="wings_net_traffic_show_units_title">Tampilkan satuan</string>
+    <string name="wings_net_show_units_off">Nonaktif</string>
+    <string name="wings_net_show_units_on">Aktif</string>
+    <string name="wings_net_show_units_compact">Ringkas</string>
+    <string name="wings_net_traffic_autohide_title">Sembunyikan otomatis</string>
+    <string name="wings_net_traffic_autohide_summary">Sembunyikan monitor saat tidak ada aktivitas jaringan</string>
+    <string name="wings_net_traffic_hide_arrows_title">Sembunyikan panah</string>
+    <string name="wings_net_traffic_hide_arrows_summary">Sembunyikan panah indikator unggah dan unduh</string>
+
+    <string name="wings_misc_category">Gestur &amp; ikon</string>
+    <string name="wings_dt2s_statusbar_title">Ketuk dua kali untuk mematikan layar</string>
+    <string name="wings_dt2s_statusbar_summary">Ketuk dua kali pada bilah status untuk mematikan layar</string>
+    <string name="wings_statusbar_icons_title">Ikon sistem</string>
+    <string name="wings_statusbar_icons_summary">Pilih ikon yang ditampilkan pada bilah status</string>
+
+    <!-- Quick Settings -->
+    <string name="wings_qs_panel_category">Perilaku panel</string>
+    <string name="wings_qs_quick_pulldown_title">Tarik cepat Setelan Cepat</string>
+    <string name="wings_qs_dual_shade_title">Dual Shade</string>
+    <string name="wings_qs_dual_shade_summary">Pisahkan panel notifikasi dan Setelan Cepat (Android 17)</string>
+
+    <string name="wings_qs_brightness_category">Penggeser kecerahan</string>
+    <string name="wings_qs_brightness_slider_title">Penggeser kecerahan</string>
+    <string name="wings_brightness_never">Jangan tampilkan</string>
+    <string name="wings_brightness_expanded">Tampilkan saat diperluas</string>
+    <string name="wings_brightness_always">Selalu tampilkan</string>
+    <string name="wings_qs_brightness_position_title">Posisi penggeser</string>
+    <string name="wings_qs_auto_brightness_title">Ikon kecerahan otomatis</string>
+    <string name="wings_qs_auto_brightness_summary">Tampilkan tombol kecerahan adaptif di sebelah penggeser</string>
+
+    <!-- Lock Screen -->
+    <string name="wings_lockscreen_security_category">Keamanan</string>
+    <string name="wings_lockscreen_power_menu_title">Menu daya di layar kunci aman</string>
+    <string name="wings_lockscreen_power_menu_summary">Izinkan membuka menu daya saat perangkat terkunci</string>
+    <string name="wings_lockscreen_scramble_pin_title">Acak tata letak PIN</string>
+    <string name="wings_lockscreen_scramble_pin_summary">Acak posisi angka PIN setiap kali membuka kunci</string>
+
+    <string name="wings_lockscreen_display_category">Tampilan</string>
+    <string name="wings_lockscreen_rotation_title">Izinkan rotasi layar kunci</string>
+    <string name="wings_lockscreen_rotation_summary">Putar layar kunci saat perangkat dimiringkan</string>
+
+    <!-- Buttons & Hardware -->
+    <string name="wings_buttons_volume_category">Tombol volume</string>
+    <string name="wings_volume_panel_left_title">Panel volume di kiri</string>
+    <string name="wings_volume_panel_left_summary">Tampilkan panel volume di sisi kiri layar</string>
+    <string name="wings_volume_swap_title">Sesuaikan tombol volume saat rotasi</string>
+    <string name="wings_volume_swap_summary">Tukar tombol volume naik dan turun saat layar diputar</string>
+    <string name="wings_volume_wake_title">Bangunkan layar dengan tombol volume</string>
+    <string name="wings_volume_wake_summary">Menekan tombol volume akan menyalakan layar</string>
+    <string name="wings_volume_answer_title">Jawab panggilan dengan tombol volume</string>
+    <string name="wings_volume_answer_summary">Tekan tombol volume untuk menjawab panggilan masuk</string>
+    <string name="wings_volume_both_mute_title">Tekan kedua tombol volume untuk bisu</string>
+    <string name="wings_volume_both_mute_summary">Tekan volume naik dan turun bersamaan untuk membisukan suara</string>
+
+    <string name="wings_buttons_power_category">Tombol daya</string>
+    <string name="wings_power_torch_title">Tahan tombol daya untuk senter</string>
+    <string name="wings_power_torch_summary">Tahan tombol daya saat layar mati untuk menyalakan senter</string>
+    <string name="wings_power_torch_timeout_title">Batas waktu senter otomatis mati</string>
+    <string name="wings_torch_timeout_never">Tidak pernah</string>
+    <string name="wings_torch_timeout_1min">1 menit</string>
+    <string name="wings_torch_timeout_2min">2 menit</string>
+    <string name="wings_torch_timeout_5min">5 menit</string>
+    <string name="wings_torch_timeout_10min">10 menit</string>
+
+    <string name="wings_buttons_hardware_category">Perangkat keras</string>
+    <string name="wings_wake_on_plug_title">Nyalakan layar saat pengisian daya</string>
+    <string name="wings_wake_on_plug_summary">Nyalakan layar saat pengisi daya disambungkan atau dilepas</string>
+    <string name="wings_high_touch_polling_title">Touch polling rate tinggi</string>
+    <string name="wings_high_touch_polling_summary">Tingkatkan laju respons sentuh pada perangkat yang mendukung</string>
+
+    <!-- System & Misc -->
+    <string name="wings_system_capture_category">Tangkapan layar &amp; keamanan</string>
+    <string name="wings_ignore_secure_title">Abaikan flag aman jendela</string>
+    <string name="wings_ignore_secure_summary">Izinkan tangkapan dan perekaman layar pada aplikasi yang membatasinya</string>
+    <string name="wings_screenshot_sound_title">Suara rana tangkapan layar</string>
+    <string name="wings_screenshot_sound_summary">Putar suara saat mengambil tangkapan layar</string>
+    <string name="wings_partial_screenshot_title">Tangkapan layar sebagian</string>
+    <string name="wings_partial_screenshot_summary">Tahan tombol daya + volume turun untuk memilih area tangkapan</string>
+
+    <string name="wings_system_theme_category">Tema &amp; perilaku</string>
+    <string name="wings_black_theme_title">Tema gelap hitam pekat</string>
+    <string name="wings_black_theme_summary">Gunakan latar belakang hitam murni di mode gelap untuk layar AMOLED</string>
+    <string name="wings_proximity_wake_title">Cegah layar menyala tidak sengaja</string>
+    <string name="wings_proximity_wake_summary">Periksa sensor jarak sebelum menyalakan layar</string>
+
+    <!-- About -->
+    <string name="wings_about_build_category">Detail build</string>
+    <string name="wings_about_version_title">Versi NuswantaraOS</string>
+    <string name="wings_about_version_format">v%1$s (%2$s)</string>
+    <string name="wings_about_build_type_title">Tipe build</string>
+    <string name="wings_about_maintainer_title">Maintainer</string>
+    <string name="wings_about_device_title">Perangkat</string>
+    <string name="wings_about_base_title">Basis platform</string>
+    <string name="wings_about_base_format">Android %1$s · LineageOS %2$s</string>
+    <string name="wings_about_build_date_title">Tanggal build</string>
+
+    <string name="wings_about_links_category">Komunitas &amp; kredit</string>
+    <string name="wings_about_github_title">Kode sumber di GitHub</string>
+    <string name="wings_about_heritage_title">Terinspirasi dari Nusantara Project</string>
+    <string name="wings_about_heritage_summary">Dihidupkan kembali untuk Android 17 dengan desain Material 3 Expressive</string>
+
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?android:attr/colorControlNormal">
+    <!-- Stylized twin Garuda wings emblem -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,4L13.5,8.5L21,6L16.5,11.5L20,13L15,15L17,18L12,15.5L7,18L9,15L4,13L7.5,11.5L3,6L10.5,8.5Z" />
+</vector>

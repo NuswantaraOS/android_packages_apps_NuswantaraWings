@@ -1,0 +1,14 @@
+# Copyright (C) 2026 NuswantaraOS
+# Licensed under the Apache License, Version 2.0
+
+# Keep Fragments instantiated via reflection by AndroidX Preference
+-keep public class org.nuswantara.wings.fragments.** {
+    public <init>();
+}
+
+# Keep custom Preferences instantiated from XML
+-keep public class * extends androidx.preference.Preference {
+    public <init>(android.content.Context, android.util.AttributeSet);
+    public <init>(android.content.Context, android.util.AttributeSet, int);
+    public <init>(android.content.Context, android.util.AttributeSet, int, int);
+}

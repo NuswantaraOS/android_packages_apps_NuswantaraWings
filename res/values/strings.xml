@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 NuswantaraOS
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+
+    <!-- App & Dashboard -->
+    <string name="wings_title">NuswantaraWings</string>
+    <string name="wings_unknown">Unknown</string>
+    <string name="wings_off">Off</string>
+    <string name="wings_position_left">Left</string>
+    <string name="wings_position_center">Center</string>
+    <string name="wings_position_right">Right</string>
+    <string name="wings_position_top">Top</string>
+    <string name="wings_position_bottom">Bottom</string>
+
+    <string name="wings_category_interface">Interface</string>
+    <string name="wings_category_device">Device &amp; System</string>
+    <string name="wings_category_info">Information</string>
+
+    <string name="wings_statusbar_title">Status bar</string>
+    <string name="wings_statusbar_summary">Clock, battery, network traffic, and status bar icons</string>
+
+    <string name="wings_qs_title">Quick Settings</string>
+    <string name="wings_qs_summary">Quick pulldown, Dual Shade, and brightness slider</string>
+
+    <string name="wings_lockscreen_title">Lock screen</string>
+    <string name="wings_lockscreen_summary">Power menu security, PIN scramble, and rotation</string>
+
+    <string name="wings_buttons_title">Buttons &amp; hardware</string>
+    <string name="wings_buttons_summary">Volume panel, power torch, and touch response</string>
+
+    <string name="wings_system_title">System &amp; miscellaneous</string>
+    <string name="wings_system_summary">Screenshot controls, ignore FLAG_SECURE, and pure black theme</string>
+
+    <string name="wings_about_title">About NuswantaraOS</string>
+    <string name="wings_about_summary">Build version, codename, maintainer, and project info</string>
+
+    <!-- Status Bar -->
+    <string name="wings_clock_category">Clock</string>
+    <string name="wings_clock_position_title">Clock position</string>
+    <string name="wings_clock_am_pm_title">AM/PM style</string>
+    <string name="wings_am_pm_normal">Normal</string>
+    <string name="wings_am_pm_small">Small</string>
+    <string name="wings_am_pm_hidden">Hidden</string>
+    <string name="wings_clock_seconds_title">Show seconds</string>
+    <string name="wings_clock_seconds_summary">Display seconds in the status bar clock</string>
+    <string name="wings_clock_auto_hide_title">Auto-hide clock</string>
+    <string name="wings_clock_auto_hide_summary">Hide the clock when on the home screen</string>
+
+    <string name="wings_battery_category">Battery</string>
+    <string name="wings_battery_style_title">Battery icon style</string>
+    <string name="wings_battery_style_icon">Icon</string>
+    <string name="wings_battery_style_circle">Circle</string>
+    <string name="wings_battery_style_dotted_circle">Dotted circle</string>
+    <string name="wings_battery_style_text">Text only</string>
+    <string name="wings_battery_percent_title">Battery percentage</string>
+    <string name="wings_battery_percent_hidden">Hidden</string>
+    <string name="wings_battery_percent_inside">Inside the icon</string>
+    <string name="wings_battery_percent_next">Next to the icon</string>
+
+    <string name="wings_net_traffic_category">Network traffic monitor</string>
+    <string name="wings_net_traffic_mode_title">Display mode</string>
+    <string name="wings_net_traffic_off">Disabled</string>
+    <string name="wings_net_traffic_up">Upload only</string>
+    <string name="wings_net_traffic_down">Download only</string>
+    <string name="wings_net_traffic_all">Upload &amp; download</string>
+    <string name="wings_net_traffic_position_title">Position</string>
+    <string name="wings_net_traffic_units_title">Traffic units</string>
+    <string name="wings_net_units_kilobits">Kilobits per second (kb/s)</string>
+    <string name="wings_net_units_megabits">Megabits per second (Mb/s)</string>
+    <string name="wings_net_units_kilobytes">Kilobytes per second (kB/s)</string>
+    <string name="wings_net_units_megabytes">Megabytes per second (MB/s)</string>
+    <string name="wings_net_units_auto">Automatic</string>
+    <string name="wings_net_traffic_show_units_title">Show units</string>
+    <string name="wings_net_show_units_off">Off</string>
+    <string name="wings_net_show_units_on">On</string>
+    <string name="wings_net_show_units_compact">Compact</string>
+    <string name="wings_net_traffic_autohide_title">Auto-hide</string>
+    <string name="wings_net_traffic_autohide_summary">Hide traffic monitor when there is no activity</string>
+    <string name="wings_net_traffic_hide_arrows_title">Hide arrows</string>
+    <string name="wings_net_traffic_hide_arrows_summary">Hide upload and download indicator arrows</string>
+
+    <string name="wings_misc_category">Gestures &amp; icons</string>
+    <string name="wings_dt2s_statusbar_title">Tap to sleep</string>
+    <string name="wings_dt2s_statusbar_summary">Double-tap the status bar to turn off the display</string>
+    <string name="wings_statusbar_icons_title">System icons</string>
+    <string name="wings_statusbar_icons_summary">Choose which status bar icons are shown</string>
+
+    <!-- Quick Settings -->
+    <string name="wings_qs_panel_category">Panel behavior</string>
+    <string name="wings_qs_quick_pulldown_title">Quick pulldown</string>
+    <string name="wings_qs_dual_shade_title">Dual Shade</string>
+    <string name="wings_qs_dual_shade_summary">Separate notifications and Quick Settings panels (Android 17)</string>
+
+    <string name="wings_qs_brightness_category">Brightness slider</string>
+    <string name="wings_qs_brightness_slider_title">Brightness slider</string>
+    <string name="wings_brightness_never">Never show</string>
+    <string name="wings_brightness_expanded">Show when expanded</string>
+    <string name="wings_brightness_always">Show always</string>
+    <string name="wings_qs_brightness_position_title">Slider position</string>
+    <string name="wings_qs_auto_brightness_title">Auto-brightness icon</string>
+    <string name="wings_qs_auto_brightness_summary">Show the adaptive brightness toggle next to the slider</string>
+
+    <!-- Lock Screen -->
+    <string name="wings_lockscreen_security_category">Security</string>
+    <string name="wings_lockscreen_power_menu_title">Power menu on secure lock screen</string>
+    <string name="wings_lockscreen_power_menu_summary">Allow opening the power menu while the device is locked</string>
+    <string name="wings_lockscreen_scramble_pin_title">Scramble PIN layout</string>
+    <string name="wings_lockscreen_scramble_pin_summary">Randomize PIN keypad numbers each time you unlock</string>
+
+    <string name="wings_lockscreen_display_category">Display</string>
+    <string name="wings_lockscreen_rotation_title">Allow lock screen rotation</string>
+    <string name="wings_lockscreen_rotation_summary">Rotate the lock screen when the device is rotated</string>
+
+    <!-- Buttons & Hardware -->
+    <string name="wings_buttons_volume_category">Volume keys</string>
+    <string name="wings_volume_panel_left_title">Volume panel on left</string>
+    <string name="wings_volume_panel_left_summary">Display the volume panel on the left side of the screen</string>
+    <string name="wings_volume_swap_title">Reorient volume buttons</string>
+    <string name="wings_volume_swap_summary">Swap volume up and down when the screen is rotated</string>
+    <string name="wings_volume_wake_title">Wake device with volume keys</string>
+    <string name="wings_volume_wake_summary">Pressing either volume key turns on the screen</string>
+    <string name="wings_volume_answer_title">Answer calls with volume keys</string>
+    <string name="wings_volume_answer_summary">Press a volume key to answer incoming calls</string>
+    <string name="wings_volume_both_mute_title">Press both volume keys to mute</string>
+    <string name="wings_volume_both_mute_summary">Press volume up and down together to toggle mute</string>
+
+    <string name="wings_buttons_power_category">Power button</string>
+    <string name="wings_power_torch_title">Long-press power for flashlight</string>
+    <string name="wings_power_torch_summary">Hold the power button while the screen is off to toggle the flashlight</string>
+    <string name="wings_power_torch_timeout_title">Flashlight auto-off timeout</string>
+    <string name="wings_torch_timeout_never">Never</string>
+    <string name="wings_torch_timeout_1min">1 minute</string>
+    <string name="wings_torch_timeout_2min">2 minutes</string>
+    <string name="wings_torch_timeout_5min">5 minutes</string>
+    <string name="wings_torch_timeout_10min">10 minutes</string>
+
+    <string name="wings_buttons_hardware_category">Hardware</string>
+    <string name="wings_wake_on_plug_title">Wake on plug</string>
+    <string name="wings_wake_on_plug_summary">Turn the screen on when connecting or disconnecting a charger</string>
+    <string name="wings_high_touch_polling_title">High touch polling rate</string>
+    <string name="wings_high_touch_polling_summary">Increase touch sampling rate on supported devices</string>
+
+    <!-- System & Misc -->
+    <string name="wings_system_capture_category">Screen capture &amp; security</string>
+    <string name="wings_ignore_secure_title">Ignore window secure flags</string>
+    <string name="wings_ignore_secure_summary">Allow screenshots and screen recordings in apps that restrict capture</string>
+    <string name="wings_screenshot_sound_title">Screenshot shutter sound</string>
+    <string name="wings_screenshot_sound_summary">Play a sound when taking a screenshot</string>
+    <string name="wings_partial_screenshot_title">Partial screenshot</string>
+    <string name="wings_partial_screenshot_summary">Press and hold power + volume down to capture a selected region</string>
+
+    <string name="wings_system_theme_category">Theme &amp; behavior</string>
+    <string name="wings_black_theme_title">Pure black dark theme</string>
+    <string name="wings_black_theme_summary">Use true black backgrounds in dark mode for AMOLED screens</string>
+    <string name="wings_proximity_wake_title">Prevent accidental wake-up</string>
+    <string name="wings_proximity_wake_summary">Check the proximity sensor before waking the screen</string>
+
+    <!-- About -->
+    <string name="wings_about_build_category">Build details</string>
+    <string name="wings_about_version_title">NuswantaraOS version</string>
+    <string name="wings_about_version_format">v%1$s (%2$s)</string>
+    <string name="wings_about_build_type_title">Build type</string>
+    <string name="wings_about_maintainer_title">Maintainer</string>
+    <string name="wings_about_device_title">Device</string>
+    <string name="wings_about_base_title">Platform base</string>
+    <string name="wings_about_base_format">Android %1$s · LineageOS %2$s</string>
+    <string name="wings_about_build_date_title">Build date</string>
+
+    <string name="wings_about_links_category">Community &amp; credits</string>
+    <string name="wings_about_github_title">Source code on GitHub</string>
+    <string name="wings_about_heritage_title">Inspired by Nusantara Project</string>
+    <string name="wings_about_heritage_summary">Revived for Android 17 with modern Material 3 Expressive design</string>
+
+</resources>
